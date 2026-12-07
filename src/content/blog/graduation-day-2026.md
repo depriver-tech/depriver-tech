@@ -9,8 +9,7 @@ slides:
   - "My graduation day, 5 December 2026. A portrait in my cap and gown in Mbeya, Tanzania."
   - "The road here. From Kitwe Village to learning to code in Mbeya, pictured on a motorcycle in my graduation gown."
   - "What I take with me. Ask a better question, try again, and share what I learn."
-  - "A moment to celebrate. My graduation cap spins above me."
-  - "The people beside me. Photos with people who came to celebrate. Asanteni sana."
+  - "Time to celebrate. I frame the camera with my hands and smile in my graduation gown."
   - "What comes next. I’m continuing with a bachelor’s in Computer Science at MUST."
 ---
 
@@ -24,7 +23,7 @@ The habit I want to keep from my diploma years is simple. When I get stuck, I wa
 
 ## The people beside me
 
-There’s a photo here of my graduation cap in the air. I’m glad we caught it. I’m just as glad we got the pictures with the people who came to celebrate with me. To everyone who encouraged me, taught me, or showed up on the day, **asanteni sana**.
+I’m glad I took time to enjoy the day. To everyone who encouraged me, taught me, or showed up on the day, **asanteni sana**.
 
 ## What comes next
 
